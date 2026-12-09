@@ -115,7 +115,7 @@ def convert(amount, src, dst):
 
 @dp.message_handler(commands=["start", "help"])
 async def cmd_start(message: types.Message):
-    await message.reply(
+    await message.reply("Не понял. Пример: <b>100 USD RUB</b>")
         "Привет! Я конвертирую валюты.\n\n"
         "Формат: 100 USD RUB или 50 евро\n"
         "Команды: /currencies — список валют, /stats — статистика"
